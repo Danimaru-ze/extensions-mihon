@@ -17,16 +17,8 @@ Our goal is to provide a seamless and reliable manga and comic reading experienc
 
 ## 🚀 Quick Start (Installation)
 
-To get started, you can easily add this repository directly into your app.
+To get started, you can add this repository manually within your app:
 
-### Method 1: Direct Add (Recommended)
-You can automatically add the repository by visiting our main page:
-
-👉 **[Add Danimaru Repository](https://www.instagram.com/_dny.s/)**  
-*(Clicking the link will prompt your app to add the repository automatically)*
-
-### Method 2: Manual Add
-If the direct link doesn't work, you can add it manually within your app:
 1. Go to **Settings > Browse > Extension repos**
 2. Tap **Add** and paste the following URL:
    ```text
